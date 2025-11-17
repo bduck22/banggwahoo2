@@ -1,0 +1,845 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.59f1-063c55f2fd0f' branch; Version is '6000.0.59f2 (ef281c76c3c1) revision 15673372'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'ko' Physical Memory: 7805 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-10-21T07:45:42Z
+
+COMMAND LINE ARGUMENTS:
+D:\Editer\6000.0.59f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/Unity/My project (1)12
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+63591
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Unity/My project (1)12
+D:/Unity/My project (1)12
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [19748]  Target information:
+
+Player connection [19748]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 4060153306 [EditorId] 4060153306 [Version] 1048832 [Id] WindowsEditor(7,BOOK-UOG2EOKOQH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19748]  * "[IP] 172.28.3.62 [Port] 0 [Flags] 2 [Guid] 4060153306 [EditorId] 4060153306 [Version] 1048832 [Id] WindowsEditor(7,BOOK-UOG2EOKOQH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19748] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19748] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 462.29 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.59f2 (ef281c76c3c1)
+[Subsystems] Discovering subsystems at path D:/Editer/6000.0.59f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/My project (1)12/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Iris(R) Xe Graphics (ID=0x46a6)
+    Vendor:   Intel
+    VRAM:     3902 MB
+    Driver:   30.0.101.2079
+Initialize mono
+Mono path[0] = 'D:/Editer/6000.0.59f2/Editor/Data/Managed'
+Mono path[1] = 'D:/Editer/6000.0.59f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Editer/6000.0.59f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56896
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Editer/6000.0.59f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: D:/Editer/6000.0.59f2/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.004320 seconds.
+- Loaded All Assemblies, in  0.539 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 381 ms
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.791 seconds
+Domain Reload Profiling: 1331ms
+	BeginReloadAssembly (167ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (272ms)
+		LoadAssemblies (166ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (267ms)
+			TypeCache.Refresh (266ms)
+				TypeCache.ScanAssembly (249ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (792ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (739ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (471ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (61ms)
+			ProcessInitializeOnLoadAttributes (128ms)
+			ProcessInitializeOnLoadMethodAttributes (75ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.918 seconds
+Refreshing native plugins compatible for Editor in 0.76 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.082 seconds
+Domain Reload Profiling: 1998ms
+	BeginReloadAssembly (182ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (648ms)
+		LoadAssemblies (420ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (327ms)
+			TypeCache.Refresh (249ms)
+				TypeCache.ScanAssembly (231ms)
+			BuildScriptInfoCaches (61ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1082ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (750ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (173ms)
+			ProcessInitializeOnLoadAttributes (509ms)
+			ProcessInitializeOnLoadMethodAttributes (45ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.07 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6742 unused Assets / (7.5 MB). Loaded Objects now: 7407.
+Memory consumption went from 142.7 MB to 135.2 MB.
+Total: 10.919400 ms (FindLiveObjects: 1.434000 ms CreateObjectMapping: 0.605500 ms MarkObjects: 5.546400 ms  DeleteObjects: 3.331600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 106369.850466 seconds.
+  path: Assets
+  artifactKey: Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c391582d739b6e62a5220f35cbb167ac') in 0.007194 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.883938 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe725525adbe7fcfe63a2b73605cf370') in 0.0382453 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.780942 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b583c377e7b43e3e6b6774a93b62a1d6') in 0.0056732 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.116383 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0db1e7f9507f96cb06b5502e0beace7f') in 0.0149718 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 100.348667 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5fcdc5a8059566cb3357812d7fc86d46') in 0.0197316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.511605 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f43fea1b457823a7a60546945f3dfe4e') in 0.006303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.819357 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '298e10158d9158039b6181880f1c04bf') in 0.0067459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.324186 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94b77d0db9e49ef99ad5cc17dda205cb') in 0.007341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.135188 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1e5253240e3e702ae5870f41b52c9064') in 0.0070697 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.573102 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b0f92b97d735bbd7ad196d113b69a592') in 0.008082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.984582 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '750e5e65bbbd3772f1ccf932f57c255c') in 0.0074674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.491435 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4bb1af296c01f8bb2458d3fc2b3d6f9') in 0.006638 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.232473 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94abccd18822163142a698beef893b5c') in 0.0068819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.613701 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9148cf464de67a61650b894cd56fca3') in 0.0074597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 156.771969 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a2d09f51b09eef54f89efbf051de646e') in 0.0163512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 432.976143 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f484e91dbe3adbf6a0b08883b1eb572b') in 0.0421184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 54.781562 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7395e00422220b16c57c93a570d1c622') in 0.0142332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.849636 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '61651ca16cbc1d2fd8c1344cf42dc980') in 0.0190791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.657550 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc9f482a1ae83fa13cfdbefad87c007a') in 0.0337503 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.599647 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9e5f5d83e580a03b5cf57c4c78f5623') in 0.0104363 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.241989 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ad7daed755afaca3439b4b82c418288') in 0.0145656 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.330688 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '08e946a928f30926121c055430e57ab6') in 0.0153496 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.585968 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da053acaa1bc617eb63286dc1ab3c070') in 0.0145174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 45.476636 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0d2c05be943209e20d940030d51371e1') in 0.0175316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.615327 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2804d50c33a28d6070dc744ee00c1846') in 0.0120337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 34.063153 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '597ce1b1bcc313f15461c84ce680a851') in 0.0125943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.305479 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '28263f27097164a52882272809dca1b7') in 0.0105248 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.808714 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4bef12d15443c3574176a2536ed90ef8') in 0.0093288 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 30.645601 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '960e2b9e5a5bce0806161d58bab21f60') in 0.016083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.230982 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e03494e4d174e514ed509443ac4c084c') in 0.0095311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 25.863908 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '49f1cf74e833a3765d61be0f755c5979') in 0.0101678 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.907847 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bfae7b8c9d1d03285b69720e221a7568') in 0.0097751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 81.322790 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a351686b37bd48c0af8249f703334f92') in 0.0121968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 97.880040 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '04a0ce628390e5da3319e23ef95daef8') in 0.0099644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 43.728293 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3b4640b077c5fae80177f81ca8dcf68') in 0.0083456 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.508679 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '715765c321de1b82e2501c31b22f90cd') in 0.0083836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.426689 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '90fdd8f382e8cd284924f4ea75ea906e') in 0.0092363 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.939067 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1fed4053a75a07c7d3a54da070751a35') in 0.0060862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 150.008611 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87230074919e0cd18115e6ff6cd0bd07') in 0.0155102 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.196306 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e231e9217d110b0de18a18f88e2cc06') in 0.0099665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.679151 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'df03848d80f444dc4955a07d2b220d61') in 0.0068198 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.182855 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '70c3a725e4d3cdbf211dae866855a79a') in 0.0078603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.401244 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fd6b78c442e28b5c9c9f554e64c87295') in 0.0084473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 132.481374 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '74a880f73849b7654fad256ee9d5e84c') in 0.0145826 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.551578 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '802214473d3e60a4c7ef7d1ef4edbda2') in 0.0075133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.715522 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc749d48ab5aa71ef8b1a85656820376') in 0.005018 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.348387 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f57595b2ef69a96c5d545dd508f98ee') in 0.0089967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 99.937822 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd65cc38456d07ecd26329995f132d33d') in 0.0062719 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.887466 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6cee58e26be87c65b8e1a20b72245f1') in 0.0046733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.683869 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47957161a4dd98aa5d5dd38661f0a3d2') in 0.0050069 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.871175 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3e4f4b9922a73302ab439255e2341068') in 0.0066107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.858162 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5d6042a5fe1f35aefec43ee932e46022') in 0.0053525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 30.906783 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8cd6c3342e1460c8a05398679749d3b3') in 0.0056194 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 84.779621 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f225393910a2ae590de0b55807b880fa') in 0.0063079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.386011 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e49ab35aca7d215ea1706defa8fc9d88') in 0.0050963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.108479 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '627151f053734ebc5d19927333055100') in 0.0048817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.010900 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e92a72753fe1dfb60484ee55955d464') in 0.005423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.410579 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '23e46ec8c81c64d75099f36a198ef341') in 0.005133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.759058 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87459c8256fbf00fa8c45f9ba3f186c3') in 0.0043664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 112.639471 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b8d683e393b38e640ee1a28e8797d3b') in 0.0063559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 34.521822 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31507c9cb3a39117f96cfc81ed173060') in 0.0061885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.122296 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e6e510df68f26c5c31903dd1296b415') in 0.004959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.369342 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc1cfe8c7fe1f5a776d2db78eee318ac') in 0.0062043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.499447 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0137ab45103e021aeaf774e3a705f287') in 0.0042366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 107.256400 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ff8fb3338b6aad05299d2abe8af8594') in 0.0057971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.030386 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '919f57c84a9132b7f17fb383f34c1a75') in 0.0068374 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.255168 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '58f560c0c31f791f50977af4a69fb308') in 0.0043003 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 106.495945 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94808c2ab526739cf77c21eb08f8b373') in 0.0073777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.455034 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b1e1216f4f07f20d1c66008b80a25f3b') in 0.0067095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.275945 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5793da3338bc07a1a35ddfd61d1f1325') in 0.006695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.807105 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'df6c4491a04ea89be59e41d122e20e60') in 0.0046172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 50.133181 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00fa04002391ef6d0eed1154c68bfd5b') in 0.0050646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 78.779177 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '19f949d4adf3cd957a8cf5616eab0c78') in 0.0067758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.205051 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2b0490a5841d3f47cd0e1b0e0134f31c') in 0.004127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 589.667688 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd6e7433a61d7403daa3ee30c2b8b9179') in 0.0371704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.911907 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c3154efcc3dd052a5b6b5b78e5358f3d') in 0.0068877 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 208.403878 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e44f7d6d9d7fe26b83281a8c0798819') in 0.0091587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.823902 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '293e3f3fd9622bd178ec79a75724568c') in 0.0072833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 80.078072 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bdf09d3a3ba6a237aad08e37774ef9d3') in 0.0081038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 69.072057 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '749c4a9e2914c88e40e75bb8f4ea4bdf') in 0.0084602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 62.403363 seconds.
+  path: Assets/TEST.vfx
+  artifactKey: Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TEST.vfx using Guid(115b4df4a58ac1d4ea1b1c3f42901817) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3be2fc4bf74f0ea733e1be85b74f8f3a') in 0.0076085 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
